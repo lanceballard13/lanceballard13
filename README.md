@@ -36,3 +36,7 @@ Cloud Security Engineer, GRC Engineer (FedRAMP, GovCloud), and DevSecOps roles.
 | Continuous compliance reporting | Python pulls AWS Config and Security Hub findings into a POA&M-style report | Planned |
 
 I'll link each repo here as it ships.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/lanceballard13/)
