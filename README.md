@@ -16,6 +16,7 @@ Cloud Security Engineer, GRC Engineer (FedRAMP, GovCloud), and DevSecOps roles.
 - CISM and CRISC (ISACA)
 - AWS Certified Solutions Architect – Associate
 - CompTIA Security+ CE
+- Studying for: AWS Certified Security – Specialty
 
 ## Skills
 
